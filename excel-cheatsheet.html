@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Excel Shortcuts Cheat Sheet | SuccessReady</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  body { background: #fff; }
+  .sheet {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 2rem;
+  }
+  .sheet-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid var(--navy);
+    padding-bottom: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  .sheet-header h1 { margin-bottom: 0.15rem; font-size: 1.6rem; }
+  .sheet-header p { margin: 0; color: var(--text-light); font-size: 0.9rem; }
+  .two-col {
+    columns: 2;
+    column-gap: 2rem;
+  }
+  .two-col .table-wrap { break-inside: avoid; margin: 0 0 1.25rem; }
+  .two-col h3 { break-after: avoid; margin-bottom: 0.5rem; font-size: 1rem; }
+  table { font-size: 0.85rem; }
+  th, td { padding: 0.45rem 0.6rem; }
+  .print-actions { text-align: center; margin: 1.5rem 0; }
+  @media (max-width: 700px) {
+    .two-col { columns: 1; }
+  }
+</style>
+</head>
+<body>
+
+<div class="print-actions no-print">
+  <a href="excel-basics.html">&larr; Back to Excel Basics</a>
+  &nbsp;&middot;&nbsp;
+  <button class="btn btn-primary" style="border:none;cursor:pointer;" onclick="window.print()">Print / Save as PDF</button>
+</div>
+
+<div class="sheet">
+  <div class="sheet-header">
+    <div>
+      <h1>Excel Shortcuts Cheat Sheet</h1>
+      <p>SuccessReady &middot; Quick reference for your first spreadsheet job</p>
+    </div>
+    <div class="brand-mark" style="width:44px;height:44px;font-size:1.1rem;">SR</div>
+  </div>
+
+  <div class="two-col">
+    <div>
+      <h3>File &amp; Editing</h3>
+      <div class="table-wrap">
+        <table>
+          <tr><th>Action</th><th>Windows</th><th>Mac</th></tr>
+          <tr><td>Save</td><td>Ctrl+S</td><td>&#8984;+S</td></tr>
+          <tr><td>Undo</td><td>Ctrl+Z</td><td>&#8984;+Z</td></tr>
+          <tr><td>Redo</td><td>Ctrl+Y</td><td>&#8984;+&#8679;+Z</td></tr>
+          <tr><td>Copy</td><td>Ctrl+C</td><td>&#8984;+C</td></tr>
+          <tr><td>Cut</td><td>Ctrl+X</td><td>&#8984;+X</td></tr>
+          <tr><td>Paste</td><td>Ctrl+V</td><td>&#8984;+V</td></tr>
+          <tr><td>Edit cell</td><td>F2</td><td>&#8963;+U</td></tr>
+          <tr><td>Find</td><td>Ctrl+F</td><td>&#8984;+F</td></tr>
+        </table>
+      </div>
+
+      <h3>Formatting</h3>
+      <div class="table-wrap">
+        <table>
+          <tr><th>Action</th><th>Windows</th><th>Mac</th></tr>
+          <tr><td>Bold</td><td>Ctrl+B</td><td>&#8984;+B</td></tr>
+          <tr><td>Italic</td><td>Ctrl+I</td><td>&#8984;+I</td></tr>
+          <tr><td>Underline</td><td>Ctrl+U</td><td>&#8984;+U</td></tr>
+          <tr><td>Add border</td><td>Ctrl+Shift+&amp;</td><td>&#8984;+&#8679;+&amp;</td></tr>
+          <tr><td>Currency format</td><td>Ctrl+Shift+$</td><td>&#8984;+&#8679;+$</td></tr>
+          <tr><td>Percent format</td><td>Ctrl+Shift+%</td><td>&#8984;+&#8679;+%</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div>
+      <h3>Navigation &amp; Selection</h3>
+      <div class="table-wrap">
+        <table>
+          <tr><th>Action</th><th>Windows</th><th>Mac</th></tr>
+          <tr><td>Select row</td><td>Shift+Space</td><td>&#8679;+Space</td></tr>
+          <tr><td>Select column</td><td>Ctrl+Space</td><td>&#8963;+Space</td></tr>
+          <tr><td>Jump to data edge</td><td>Ctrl+arrow</td><td>&#8984;+arrow</td></tr>
+          <tr><td>Select to data edge</td><td>Ctrl+Shift+arrow</td><td>&#8984;+&#8679;+arrow</td></tr>
+          <tr><td>Go to cell A1</td><td>Ctrl+Home</td><td>&#8984;+Home</td></tr>
+          <tr><td>Select all</td><td>Ctrl+A</td><td>&#8984;+A</td></tr>
+        </table>
+      </div>
+
+      <h3>Rows, Columns &amp; Formulas</h3>
+      <div class="table-wrap">
+        <table>
+          <tr><th>Action</th><th>Windows</th><th>Mac</th></tr>
+          <tr><td>Insert row/column</td><td>Ctrl++</td><td>&#8984;++</td></tr>
+          <tr><td>Delete row/column</td><td>Ctrl+-</td><td>&#8984;+-</td></tr>
+          <tr><td>New sheet tab</td><td>Shift+F11</td><td>&#8679;+F11</td></tr>
+          <tr><td>Autosum</td><td>Alt+=</td><td>&#8984;+&#8679;+T</td></tr>
+          <tr><td>Fill down</td><td>Ctrl+D</td><td>&#8984;+D</td></tr>
+          <tr><td>Insert today's date</td><td>Ctrl+;</td><td>&#8984;+;</td></tr>
+          <tr><td>Toggle $ reference</td><td>F4</td><td>&#8984;+T</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <h3 style="margin-top:1rem;">Core functions to know</h3>
+  <div class="table-wrap">
+    <table>
+      <tr><th>Function</th><th>What it does</th><th>Example</th></tr>
+      <tr><td>SUM</td><td>Adds a range of numbers</td><td>=SUM(A1:A10)</td></tr>
+      <tr><td>AVERAGE</td><td>Averages a range</td><td>=AVERAGE(B1:B10)</td></tr>
+      <tr><td>COUNT</td><td>Counts numeric cells</td><td>=COUNT(C1:C20)</td></tr>
+      <tr><td>MAX / MIN</td><td>Largest / smallest value</td><td>=MAX(D1:D10)</td></tr>
+      <tr><td>IF</td><td>Conditional value</td><td>=IF(A1&gt;10,"Pass","Fail")</td></tr>
+      <tr><td>VLOOKUP</td><td>Looks up a matching value</td><td>=VLOOKUP(A2,D:F,2,FALSE)</td></tr>
+    </table>
+  </div>
+
+  <p class="small" style="text-align:center;margin-top:1.5rem;">successready &middot; free, always</p>
+</div>
+
+</body>
+</html>
